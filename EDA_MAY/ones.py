@@ -1,0 +1,10 @@
+import numpy as np
+a=np.ones([2,3,4],dtype=int)
+b=np.ones([2,3],dtype=int)
+c=np.ones([2],dtype=int)
+print(a)
+print(b)
+print(c)
+print(a.ndim)
+print(b.ndim)
+print(c.ndim)
